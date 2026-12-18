@@ -7,3 +7,9 @@ if day=="monday":
     print("to day is monaday")
 elif day=="tuesday":
     print("to day paln is go to hanuman temple")
+elif day=="wednesday":
+    print("wednesday plan is go to college")
+
+
+
+print("------------THANK YOU------------")
